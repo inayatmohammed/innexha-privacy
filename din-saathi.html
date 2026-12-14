@@ -24,9 +24,9 @@
 <body><main>
 <div class="nav"><a href="index.html">All apps</a></div>
 <h1>Privacy Policy for Din Saathi</h1>
-<p><strong>Effective date:</strong> 4 November 2026<br><strong>Publisher:</strong> Innexha Solutions<br><strong>Contact:</strong> <a href="mailto:innexhasolutions@gmail.com">innexhasolutions@gmail.com</a><br><strong>Policy URL:</strong> https://inayatmohammed.github.io/innexha-privacy/din-saathi.html</p>
+<p><strong>Effective date:</strong> 4 November 2026<br><strong>Publisher:</strong> Innexha Solutions, India<br><strong>Contact:</strong> <a href="mailto:innexhasolutions@gmail.com">innexhasolutions@gmail.com</a><br><strong>Policy URL:</strong> https://inayatmohammed.github.io/innexha-privacy/din-saathi.html</p>
 <h2>Summary</h2>
-<p>Din Saathi is a daily planner for Android: tasks, schedule, reminders, habits, routines, a focus timer, notes and an optional AI assistant called "Saathi". Everything you plan is stored on your phone. We (Innexha Solutions) do not run a server for this app, the app has no account or login, and we cannot see your data.</p>
+<p>Din Saathi is a daily planner for Android: tasks, schedule, reminders, habits, routines, a focus timer, notes and an optional AI assistant called "Saathi". Everything you plan is stored on your phone. The app has no account or login, and we (Innexha Solutions) cannot see your data. Our only server is a small AI relay that passes AI messages to Google without storing them.</p>
 <p>Two Google services can receive data from the app:</p>
 <p>1. <strong>Google Gemini (AI assistant), only when you use the AI.</strong> Your chat messages are sent to Google's Gemini API to create replies. This happens only after you agree to an in-app notice, and you can turn the AI off at any time. 2. <strong>Google AdMob (ads).</strong> Small banner ads appear on three screens (Habits, Stats and Notes). The Google Mobile Ads SDK collects some device information to deliver ads.</p>
 <p>Both are described in detail below.</p>
@@ -37,9 +37,9 @@
 <p><strong>Notifications.</strong> Reminders and the focus-timer alert are local notifications scheduled on your phone by Android. No push service or server is involved.</p>
 <h2>The AI assistant (Google Gemini)</h2>
 <p>The AI is optional. Before the first AI message, the app shows a notice and asks you to tap "I agree". Until you agree, or if you turn "Use AI" off in Settings, Saathi works only as a simple offline helper and nothing is sent.</p>
-<p><strong>What is sent when you use the AI.</strong> Each time you send a message, the app sends directly from your phone to Google's Gemini API (generativelanguage.googleapis.com), encrypted in transit (HTTPS):</p>
+<p><strong>What is sent when you use the AI.</strong> Each time you send a message, the app sends the following, encrypted in transit (HTTPS), to Innexha's AI relay, which forwards it to Google's Gemini API:</p>
 <ul><li>your most recent chat messages (up to the last 20 messages of the conversation: your messages and earlier AI replies);</li><li>the current date, time and time zone of your phone, so that "tomorrow at 5pm" can be understood;</li><li><strong>only if you turn on "Share my tasks with the assistant"</strong> (off by default): the titles of today's tasks;</li><li>fixed instructions written by us that tell the AI how to behave.</li></ul>
-<p>Nothing else from the app is sent: not your notes, habits, routines, reminders, schedule, focus history or other tasks. As with any internet request, Google also receives technical information such as your device's IP address and the app's package name.</p>
+<p>Nothing else from the app is sent: not your notes, habits, routines, reminders, schedule, focus history or other tasks. The app's package name is also sent. Innexha's AI relay is a small service we run on Supabase (a cloud hosting provider). It adds our Gemini API key, checks the request and passes it to Google. It does not store or log your photo, text or the AI's answer. To stop misuse it counts requests per device for up to two days, using a scrambled (hashed) form of your IP address, never the address itself. Google sees the relay's address, not your IP address.</p>
 <p><strong>How Google may use it.</strong> Din Saathi uses the <strong>free (unpaid) tier</strong> of the Gemini API. Under Google's Gemini API terms for unpaid services, Google uses the content submitted and the generated replies to provide, improve and develop its products and machine-learning technologies, and <strong>human reviewers may read, annotate and process</strong> them. Google says it disconnects this data from the developer's account and API key before review. For this reason:</p>
 <ul><li><strong>Do not share personal, health, financial or other sensitive information with Saathi.</strong></li><li>AI replies can be wrong. Check anything important. Saathi does not give medical, legal or financial advice.</li></ul>
 <p>Google's terms and policies: Gemini API Additional Terms of Service (<a href="https://ai.google.dev/gemini-api/terms">https://ai.google.dev/gemini-api/terms</a>) and Google Privacy Policy (<a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>).</p>
@@ -65,6 +65,6 @@
 <p>If this policy changes, the updated version will be published at https://inayatmohammed.github.io/innexha-privacy/din-saathi.html with a new effective date.</p>
 <h2>Contact</h2>
 <p>Innexha Solutions, <a href="mailto:innexhasolutions@gmail.com">innexhasolutions@gmail.com</a></p>
-<footer>Innexha Solutions · <a href="mailto:innexhasolutions@gmail.com">innexhasolutions@gmail.com</a></footer>
+<footer>Innexha Solutions, India · <a href="mailto:innexhasolutions@gmail.com">innexhasolutions@gmail.com</a></footer>
 </main></body>
 </html>
