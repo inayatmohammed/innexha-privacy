@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Almari – Privacy Policy</title>
+<style>
+  :root { --bg: #fbfaf7; --fg: #1f2328; --muted: #5b636d; --link: #0b6e5b; --rule: #e3e0d8; --code: #f0ede6; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #16181b; --fg: #e6e6e3; --muted: #a2a8ae; --link: #6fd3b8; --rule: #2c3036; --code: #23272c; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 16px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.25; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 32px 0 8px; padding-top: 16px; border-top: 1px solid var(--rule); }
+  h3 { font-size: 1.05rem; margin: 24px 0 6px; }
+  a { color: var(--link); }
+  code { background: var(--code); padding: 1px 5px; border-radius: 4px; font-size: 0.9em; overflow-wrap: anywhere; }
+  ul { padding-left: 22px; } li { margin: 4px 0; }
+  .nav { font-size: 0.95rem; margin-bottom: 24px; color: var(--muted); }
+  .apps { list-style: none; padding: 0; } .apps li { margin: 10px 0; font-size: 1.1rem; }
+  footer { margin-top: 48px; color: var(--muted); font-size: 0.9rem; }
+</style>
+</head>
+<body><main>
+<div class="nav"><a href="index.html">All apps</a></div>
+<h1>Almari Privacy Policy</h1>
+<p><strong>Effective date:</strong> 8 November 2026<br><strong>Publisher:</strong> Innexha Solutions<br><strong>Contact:</strong> <a href="mailto:innexhasolutions@gmail.com">innexhasolutions@gmail.com</a><br><strong>Applies to:</strong> the Almari Android app (package <code>com.innexhasolutions.almari</code>), version 1.0.0 and later, until this policy is updated.</p>
+<p>Almari is a private digital wardrobe. In short: <strong>your clothes, photos and outfits stay on your phone. We (Innexha Solutions) do not collect, receive, store, sell or share any of your data.</strong> There is no account, no server of ours, no analytics, no crash reporting and no advertising. The only time anything leaves your phone is when you choose to use an optional feature described below (sharing a file, a backup folder you synchronise yourself, or the optional AI helper with your own key).</p>
+<h2>What the app stores on your phone</h2>
+<ul><li><strong>Clothing items:</strong> the photo, name, category, colours, season, occasions, brand, price, notes, favourites and how often you wore each item.</li><li><strong>Outfits</strong> you save and the wardrobes you create (yours and other people's, such as family).</li><li><strong>Your lists:</strong> your own categories and occasions.</li><li><strong>Settings:</strong> for example the backup folder you chose and, if you add one, your AI key.</li></ul>
+<p>This is kept in the app's private storage on your device (a local database and a photos folder). Android keeps this storage separate from other apps. Almari does not add its own encryption.</p>
+<h2>Photos and camera</h2>
+<ul><li><strong>Taking photos:</strong> the camera is used only when you tap <strong>Take photo</strong>. Android asks for permission at that moment. You can say no and still choose photos from your gallery.</li><li><strong>Choosing photos:</strong> the app uses your phone's system photo picker, so it only receives the pictures you select. It does not ask for access to your whole photo library.</li><li><strong>Copies:</strong> the picture is copied into the app's private storage, saved again as a smaller JPEG, which removes details stored inside the image file (such as the camera location). Your original photos are never changed or deleted.</li></ul>
+<h2>Backup folder (optional, recommended)</h2>
+<p>If you choose a backup folder, Almari saves a copy of your data and photos in an "Almari Backup" folder inside it, about once a day. You pick the folder using Android's folder picker, and the app can only access the folder you pick.</p>
+<ul><li>This lets you restore your wardrobe after uninstalling the app or moving to a new phone.</li><li>The files are <strong>not encrypted</strong>. Anyone who can open that folder can see them. Avoid shared folders.</li><li>If another app (for example Google Drive or a file-sync app) synchronises that folder, that app's own terms apply. Almari does not upload anything itself.</li><li>Almari keeps the 7 most recent daily copies and removes photos from the backup when you delete the items.</li></ul>
+<h2>Sharing a wardrobe (optional)</h2>
+<p>When you share a wardrobe or export your data, Almari creates an ".almari" file containing those clothes and photos and opens Android's share sheet. <strong>You choose who receives it.</strong> Once sent, the file is handled by the app and person you chose. Only share someone else's wardrobe with their permission. Importing a file adds the clothes to a new wardrobe on your phone and changes nothing you already have.</p>
+<h2>Optional AI helper (off unless you add your own key)</h2>
+<p>AI features are <strong>off by default</strong>. If you paste your own Google Gemini API key in Settings, two features become available:</p>
+<ul><li><strong>Auto-fill:</strong> when you tap the button, a resized copy of that one photo is sent to Google's Gemini service, using your key, to suggest a name, category, colour and season.</li><li><strong>Ask the stylist:</strong> when you tap Ask, your question and a short text list of your clothes in the current wardrobe (names, categories, colours, season, how recently worn; no photos) are sent to Google's Gemini service, using your key.</li></ul>
+<p>This data goes directly from your phone to Google. <strong>Innexha Solutions never receives it, and never sees your key.</strong> It is handled under Google's terms and privacy policy for the Gemini API. Free-tier use may allow Google to use submitted content to improve its products, so avoid sending private photos. Your key is stored only on your phone (and included in backups you make). You can remove it at any time in Settings.</p>
+<h2>Android's own device backup</h2>
+<p>Android has a built-in backup feature that you control in your phone's settings. Almari does not opt out of it, so when it is turned on, <strong>Android may include the app's private data (items, outfits, settings and photo copies, and your AI key if you added one) in your device backup</strong> stored in your Google account, or copy it to a new phone during a phone-to-phone transfer. This is done by Android and Google under your account and their terms; Innexha Solutions cannot access it. Android limits the size of app data in cloud backups, so a large wardrobe may not be fully included. Use the backup folder in the app for a complete copy you control.</p>
+<h2>What we do not do</h2>
+<ul><li>No accounts or sign-in.</li><li>No analytics, tracking, profiling or advertising ID.</li><li>No ads and no advertising SDKs.</li><li>No selling or sharing of data, because we never receive any.</li></ul>
+<h2>Permissions the app uses</h2>
+<ul><li><strong>Camera:</strong> only when you tap Take photo.</li><li><strong>Internet:</strong> only for the optional AI helper. Without an AI key the app makes no network requests.</li><li>Some standard technical permissions (such as network state) are included automatically by the app's software libraries. Almari does not use them to send your data anywhere.</li></ul>
+<p>The app does <strong>not</strong> request access to your location, contacts, microphone, notifications, or to your whole photo or file storage.</p>
+<h2>Children</h2>
+<p>Almari is a general-audience clothing organiser and is not directed at children under 13. It does not knowingly collect any information from anyone. Photos and details you enter about other people (including children in your family) stay on the device unless you choose to back up, share or send them to the optional AI yourself.</p>
+<h2>Deleting your data</h2>
+<ul><li>In the app you can delete an item, an outfit or an entire person's wardrobe at any time.</li><li>Uninstalling the app removes its private data from the phone.</li><li>Files in your backup folder, ".almari" files you shared, and any copy in your Android device backup are not removed by the app. You can delete those yourself.</li></ul>
+<p>Because we hold no data about you, there is nothing for us to access, correct, export or delete on our side.</p>
+<h2>Security</h2>
+<p>Your data is protected by Android's app sandbox and your phone's own security (such as your screen lock). Keep your phone locked, and store backup and shared files somewhere safe, since they are not encrypted.</p>
+<h2>Changes to this policy</h2>
+<p>If a future version changes how data is handled, we will update this policy, change the effective date above and publish it at the same address before or when that version is released.</p>
+<h2>Contact</h2>
+<p>Innexha Solutions<br>Email: <a href="mailto:innexhasolutions@gmail.com">innexhasolutions@gmail.com</a><br>Privacy policy online: https://inayatmohammed.github.io/innexha-privacy/almari.html</p>
+<footer>Innexha Solutions · <a href="mailto:innexhasolutions@gmail.com">innexhasolutions@gmail.com</a></footer>
+</main></body>
+</html>

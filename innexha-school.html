@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Innexha School – Privacy Policy</title>
+<style>
+  :root { --bg: #fbfaf7; --fg: #1f2328; --muted: #5b636d; --link: #0b6e5b; --rule: #e3e0d8; --code: #f0ede6; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #16181b; --fg: #e6e6e3; --muted: #a2a8ae; --link: #6fd3b8; --rule: #2c3036; --code: #23272c; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 16px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.25; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 32px 0 8px; padding-top: 16px; border-top: 1px solid var(--rule); }
+  h3 { font-size: 1.05rem; margin: 24px 0 6px; }
+  a { color: var(--link); }
+  code { background: var(--code); padding: 1px 5px; border-radius: 4px; font-size: 0.9em; overflow-wrap: anywhere; }
+  ul { padding-left: 22px; } li { margin: 4px 0; }
+  .nav { font-size: 0.95rem; margin-bottom: 24px; color: var(--muted); }
+  .apps { list-style: none; padding: 0; } .apps li { margin: 10px 0; font-size: 1.1rem; }
+  footer { margin-top: 48px; color: var(--muted); font-size: 0.9rem; }
+</style>
+</head>
+<body><main>
+<div class="nav"><a href="index.html">All apps</a></div>
+<h1>Privacy Policy: Innexha School</h1>
+<p>Effective date: 14 December 2026<br>Publisher: Innexha Solutions, contact <a href="mailto:innexhasolutions@gmail.com">innexhasolutions@gmail.com</a> App: Innexha School (<code>com.innexhasolutions.innexhaschool</code>)</p>
+<h2>Demo version</h2>
+<p>The current release of Innexha School is a demonstration for schools that are evaluating the product. It signs in to a demo school that contains sample data, not real students. If a school adopts Innexha School, this policy applies to its real data as described below.</p>
+<h2>Who is responsible for what</h2>
+<p>Innexha School is used by schools. <strong>Your school decides what data about students, parents and staff is entered and why, and is the "data fiduciary" (controller)</strong> under the DPDP Act. <strong>Innexha Solutions operates the app and the school's online service as a data processor on the school's instructions.</strong> Questions about a student's records, correction or retention should first go to the school.</p>
+<h2>What the app handles</h2>
+<p>When you use the app, the school's server (Supabase) stores and returns data that your school and you provide:</p>
+<ul><li>Account: email address, name, phone number if the school has entered it, role (parent, student, teacher, accountant, admin, owner).</li><li>Student records visible to you by role: name, admission number, class and section, roll number, attendance, homework, exam marks and report cards, fee invoices and payment receipts, notices, leave requests, and, for staff, details the school has entered such as date of birth, gender and address.</li><li>Content that staff upload: homework attachments (photos or documents they choose with the system picker).</li><li>Guardian consent information (date and note) is recorded by the school for students.</li></ul>
+<p>Parents and students only see their own children's or their own records. Teachers see their own sections. Admins, owners and accountants see what their role allows. These rules are enforced on the server.</p>
+<h2>Children's data</h2>
+<p>Students are usually under 18. The school is responsible for obtaining verifiable parental or guardian consent and for lawful processing. The app does not show advertisements, does not track or profile children, does not do behavioural monitoring, and does not send student data to advertisers or analytics services. The app is intended for use by parents, guardians, teachers and school staff; students may use it under school supervision.</p>
+<h2>What is stored on your device</h2>
+<ul><li>Your sign-in session token, in Android's secure storage (<code>expo-secure-store</code>).</li><li>The school you last selected (not sensitive).</li><li>Attendance entries a teacher saved while offline, until they are uploaded; then they are deleted.</li><li>Optional homework reminders you create, as local notifications on your phone. No push notification service (such as Firebase) is used.</li></ul>
+<p>Nothing else is kept on the device. Downloaded attachments are opened through the system and are not stored by the app.</p>
+<h2>Sharing</h2>
+<p>We do not sell data. We do not share it with advertisers. Data is shared only with: your school (as controller), and infrastructure providers that host the service for us (Supabase and its cloud host), under processing terms. Data is transmitted over HTTPS. The database is hosted by Supabase in its Mumbai, India region.</p>
+<h2>No ads, no analytics</h2>
+<p>The app has no advertising SDK and no analytics or crash-reporting SDK. It does not use the Android advertising ID, location, camera, microphone or contacts.</p>
+<h2>Retention and deletion</h2>
+<p>Records are kept as long as the school uses the service and its policy and the law require; the school can delete or export them. To request deletion of your account or data, use Profile &gt; "Request account deletion" in the app or write to <a href="mailto:innexhasolutions@gmail.com">innexhasolutions@gmail.com</a> from your registered address. We will coordinate with the school; some records (for example fee receipts) may need to be retained under law or the school's instructions. We respond to deletion requests within 30 days. You can also request deletion on the web at <a href="https://inayatmohammed.github.io/innexha-privacy/account-deletion.html">https://inayatmohammed.github.io/innexha-privacy/account-deletion.html</a>.</p>
+<h2>Your rights (DPDP Act 2023)</h2>
+<p>You may ask to access, correct or erase your personal data, withdraw consent, nominate someone to act for you, and complain about how it is handled. For a child, a parent or guardian exercises these rights. Contact the school first or us at <a href="mailto:innexhasolutions@gmail.com">innexhasolutions@gmail.com</a>. Grievance contact for Innexha: <a href="mailto:innexhasolutions@gmail.com">innexhasolutions@gmail.com</a>. We respond within 30 days. If you are not satisfied, you may complain to the Data Protection Board of India.</p>
+<h2>Security</h2>
+<p>Access is controlled by sign-in and by database row-level security so that users can only read the rows their role permits. Files are in a private storage bucket and are opened with short-lived links. No system is perfectly secure; report issues to <a href="mailto:innexhasolutions@gmail.com">innexhasolutions@gmail.com</a>.</p>
+<h2>Changes</h2>
+<p>We will update this page when the app or the law changes and change the effective date. Schools using the service are told about material changes by email.</p>
+<h2>Contact</h2>
+<p>Innexha Solutions, India. Email: <a href="mailto:innexhasolutions@gmail.com">innexhasolutions@gmail.com</a>.</p>
+<footer>Innexha Solutions · <a href="mailto:innexhasolutions@gmail.com">innexhasolutions@gmail.com</a></footer>
+</main></body>
+</html>
